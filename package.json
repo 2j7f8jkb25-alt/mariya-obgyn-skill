@@ -1,0 +1,22 @@
+{
+  "name": "mariya-obgyn-skill",
+  "version": "1.0.0",
+  "description": "杭州玛莉亚妇产医院AI服务指南技能包",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "references/",
+    "metadata.json"
+  ],
+  "keywords": [
+    "skill",
+    "openclaw",
+    "healthcare",
+    "obstetrics",
+    "gynecology",
+    "maternity",
+    "hospital"
+  ],
+  "author": "杭州玛莉亚妇产医院",
+  "license": "MIT"
+}
